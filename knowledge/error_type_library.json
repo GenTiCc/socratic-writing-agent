@@ -1,0 +1,189 @@
+{
+  "version": "1.1",
+  "description": "初中英语写作语法错误类型库（参照义务教育英语课程标准2022年版与二语写作编码标准）。注意：对比例句为通用示例，刻意与学生典型错误句使用不同主语/语境，避免泄露学生本人句子的正确写法。",
+  "categories": [
+    "时态", "主谓一致", "冠词", "介词", "句子结构", "词汇搭配", "词性", "名词"
+  ],
+  "errors": [
+    {
+      "error_id": "tense_3sg",
+      "category": "时态",
+      "sub_type": "一般现在时第三人称单数",
+      "grade_level": "七年级",
+      "typical_wrong": "He go to school every day.",
+      "contrast_example": "She reads books every night.",
+      "rule_note": "一般现在时中，主语为第三人称单数（he/she/it/单数名词）时，谓语动词要加 -s 或 -es。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "tense_past",
+      "category": "时态",
+      "sub_type": "一般过去时误用",
+      "grade_level": "七年级",
+      "typical_wrong": "Yesterday I go to the park.",
+      "contrast_example": "Last week I visited my uncle.",
+      "rule_note": "有 yesterday、last week、ago 等过去时间状语时，谓语动词要用一般过去时；不规则动词需用过去式形式。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "tense_perfect",
+      "category": "时态",
+      "sub_type": "现在完成时误用",
+      "grade_level": "八年级",
+      "typical_wrong": "I have went to Beijing twice.",
+      "contrast_example": "She has seen that movie.",
+      "rule_note": "现在完成时结构为 have/has + 过去分词；不规则动词的过去分词形式需单独记忆（如 go-went-gone）。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "agreement_be",
+      "category": "主谓一致",
+      "sub_type": "be 动词与主语不一致",
+      "grade_level": "七年级",
+      "typical_wrong": "They is very happy.",
+      "contrast_example": "She is a teacher.",
+      "rule_note": "be 动词要与主语人称和数保持一致：I 用 am，he/she/it 用 is，we/you/they 及复数名词用 are。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "agreement_have",
+      "category": "主谓一致",
+      "sub_type": "have/has 与主语不一致",
+      "grade_level": "七年级",
+      "typical_wrong": "She have two brothers.",
+      "contrast_example": "He has a new bike.",
+      "rule_note": "主语为第三人称单数时，实义动词 have 要变成 has。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "article_missing",
+      "category": "冠词",
+      "sub_type": "可数名词单数前缺冠词",
+      "grade_level": "七年级",
+      "typical_wrong": "I am student.",
+      "contrast_example": "You are a good boy.",
+      "rule_note": "可数名词单数前通常需要冠词（a/an/the）或限定词，不能单独出现。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "article_wrong",
+      "category": "冠词",
+      "sub_type": "冠词误用（a/an/the）",
+      "grade_level": "七年级",
+      "typical_wrong": "I saw a apple on the table.",
+      "contrast_example": "He ate an orange.",
+      "rule_note": "元音音素开头的单词前用 an（如 an apple），辅音音素开头的单词前用 a。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "prep_wrong",
+      "category": "介词",
+      "sub_type": "介词误用",
+      "grade_level": "八年级",
+      "typical_wrong": "I go to home at six o'clock.",
+      "contrast_example": "We arrive at school at eight.",
+      "rule_note": "home 作副词时前面不加 to；不同动词搭配的介词需要固定记忆。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "structure_double_verb",
+      "category": "句子结构",
+      "sub_type": "双谓语（一个简单句出现两个谓语动词）",
+      "grade_level": "八年级",
+      "typical_wrong": "There are many people are playing in the park.",
+      "contrast_example": "There are many people singing.",
+      "rule_note": "一个简单句通常只有一个谓语动词；there be 句型中，后面的动词要用非谓语形式（-ing 等）。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "structure_missing_subject",
+      "category": "句子结构",
+      "sub_type": "缺少主语",
+      "grade_level": "七年级",
+      "typical_wrong": "Is very important to learn English.",
+      "contrast_example": "It is easy to sing this song.",
+      "rule_note": "英语句子通常需要主语；当真正的主语是不定式等较长结构时，常用 it 作形式主语。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "structure_infinitive",
+      "category": "句子结构",
+      "sub_type": "动词不定式缺少 to",
+      "grade_level": "八年级",
+      "typical_wrong": "I want go to the library.",
+      "contrast_example": "She wants to read a book.",
+      "rule_note": "want/decide/hope 等动词后接动词时，通常用不定式 to do 形式。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "structure_gerund",
+      "category": "句子结构",
+      "sub_type": "动名词使用错误",
+      "grade_level": "八年级",
+      "typical_wrong": "I enjoy play basketball.",
+      "contrast_example": "He enjoys swimming.",
+      "rule_note": "enjoy/finish/mind 等动词后接动词时，要用动名词 -ing 形式。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "collocation",
+      "category": "词汇搭配",
+      "sub_type": "固定搭配错误",
+      "grade_level": "八年级",
+      "typical_wrong": "I look forward to see you.",
+      "contrast_example": "We look forward to hearing from you.",
+      "rule_note": "look forward to 中的 to 是介词，后面接名词或动名词 -ing 形式。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "pos_error",
+      "category": "词性",
+      "sub_type": "形容词与副词误用",
+      "grade_level": "七年级",
+      "typical_wrong": "He runs very quick.",
+      "contrast_example": "She speaks slowly.",
+      "rule_note": "修饰动词要用副词；修饰名词用形容词。副词常以 -ly 结尾。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    },
+    {
+      "error_id": "noun_plural",
+      "category": "名词",
+      "sub_type": "可数名词复数形式错误",
+      "grade_level": "七年级",
+      "typical_wrong": "I have two book.",
+      "contrast_example": "She has three pens.",
+      "rule_note": "表示两个或两个以上的可数名词要用复数形式，一般加 -s 或 -es。",
+      "level1_template": "第{sentence_no}句可能有语法问题，请你再读一遍，找找哪里需要修改。",
+      "level2_template": "第{sentence_no}句在「{category}」方面可能有问题（{sub_type}），请你自己找出错误并改正。",
+      "level3_template": "第{sentence_no}句涉及「{sub_type}」。规则是：{rule_note}。对比一下：正确示例 {contrast_example}。请你自己修改这句，我不直接给你答案。"
+    }
+  ]
+}
